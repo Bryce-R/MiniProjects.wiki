@@ -1,2 +1,6 @@
-![Particle filter for localization]([[https://github.com/Bryce-R/MiniProjects/blob/master/ParticleFilter/results.eps]])Welcome to the MiniProjects wiki!
+Welcome to the MiniProjects wiki!
 
+Here are the list of projects:
+
+1. Particle filter based localization using a bicycle model for map data.
+2. Kalman filter based sensor fusion of GPS data and inertial measurements.
